@@ -1,0 +1,15 @@
+# Raw source media & archives (site uses optimized WebP frames in assets/)
+*.mp4
+*.zip
+clip1frame/
+clip2frame/
+clip3frame/
+flowclipframe/
+Bmw_image.png
+e1.png
+k1.png
+k2.png
+k3.png
+k4.png
+.DS_Store
+Thumbs.db
